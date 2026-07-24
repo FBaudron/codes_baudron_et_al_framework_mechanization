@@ -652,7 +652,8 @@ p10 = ggplot(varimp_domain, aes(x = reorder(Variable , Importance), y = Importan
   theme(plot.title = element_text(hjust = 0, size = 32, face = "bold", margin = ggplot2::margin(0, 0, 10, 0)),
         legend.position = "none",
         axis.text = element_text(size = 24),
-        axis.title = element_blank(),
+        axis.title.x = element_text(size = 28, face = "bold", margin = ggplot2::margin(10, 0, 0, 0)),
+        axis.title.y = element_blank(),
         plot.margin = ggplot2::margin(10, 10, 10, 10)) +
   coord_flip()
 
