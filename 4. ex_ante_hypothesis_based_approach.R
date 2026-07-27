@@ -548,7 +548,7 @@ p6 = ggplot() + ggtitle("C - EGS rainfall variability") +
   geom_tile(data = na.omit(ocv_df), aes(x = x, y = y, fill = rain_cv), alpha = 0.8) +
   geom_spatvector(data = zim, fill = NA, linewidth = 0.5, color = "black") +
   scale_fill_viridis_c(option = "inferno") +
-  theme_bw() + labs(fill = "CV (%)") +
+  theme_bw() + labs(fill = "CV") +
   theme(plot.title = element_text(hjust = 0, size = 32, face = "bold", margin = ggplot2::margin(0, 0, 10, 0)),
         axis.title = element_blank(),
         axis.text = element_blank(),
@@ -749,7 +749,7 @@ p13 = ggplot(domain_df, aes(x = Domain, y = rain_cv, fill = Domain)) +
   scale_y_continuous(expand = expansion(mult = c(0.05, 0.1)),
                      breaks = c(0.6, 0.7, 0.8, 0.9),
                      labels = c("0.6", "0.7", "0.8", "0.9")) +
-  ylab("CV (%)") + xlab("") +
+  ylab("CV") + xlab("") +
   ggtitle("C - EGS rainfall variability") +
   theme_bw() +
   theme(plot.title = element_text(hjust = 0, size = 16, face = "bold", margin = ggplot2::margin(0, 0, 10, 0)),
